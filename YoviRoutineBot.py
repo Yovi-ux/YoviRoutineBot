@@ -20,8 +20,7 @@ from telegram.ext import (
 # YOVIROUTINEBOT - SINGLE FILE EDITION
 # ==================================================
 
-BOT_TOKEN = "9135934358:AAFds42EwZelaipAi0BgIngmIFQMFicFRkI
-"
+BOT_TOKEN = "9135934358:AAFds42EwZelaipAi0BgIngmIFQMFicFRkI"
 
 BASE_DIR = Path(__file__).resolve().parent
 DB_FILE = BASE_DIR / "yovi_routine.db"
